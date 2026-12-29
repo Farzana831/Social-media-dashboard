@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/app.js"></script>
+</head>
+<body>
+
+    <header> 
+        <h1> Social Dashboard </h1>
+        <p> Welcome to your social space! </p>
+    </header>
+
+    <nav> 
+         <ul> 
+            <li> <a href="#posts"> Posts</a></li>
+            <li> <a href="#users"> Users </a></li>
+            <li> <a href="#todos"> Todos</a></li>
+         </ul>
+    </nav>
+    
+    <main> 
+        <section id="posts">
+            <h2> Posts Feed </h2>
+            <label for="search-posts"> Search Posts: </label>
+            <input type="search"
+                   id="search-posts"
+                   placeholder="Search by title..."> 
+                   <label for="filter-user"> Filter by user : </label>
+                   <select id="filter-user">
+                     <option value="all">All Users </option>
+                   </select>
+                   <button id="reset-filters" type="button">Clear Filters</button>
+                   <button id = "favorite-only"> Favorites Only </button>
+        <p id="posts-loader">Loading posts...</p>
+            <div id="posts-container"> 
+                <!-- Posts appear here --> 
+                 </div>
+                 <div id="post-details-container"></div>
+        </section>  
+
+        <section id="users"> 
+           <h2> Users & Profiles </h2>
+           <div id="users-container"></div>
+           <div id="user-profile-container" hidden > </div>
+        </section>
+
+        <section id="todos">
+        <h2>Todo Dashboard</h2>
+        <p>Total Tasks: <span id="total-tasks">0</span></p>
+        <p>Completed Tasks: <span id="completed-tasks">0</span></p>
+        <p>Pending Tasks: <span id="pending-tasks">0</span></p>
+        <div id="todo-filters">
+        <button id="all-todos">All Tasks</button>
+        <button id="completed-todos">Completed Tasks</button>
+        <button id="pending-todos">Pending Tasks</button>
+        </div>
+        <div id="todos-container"></div>
+        </section>
+        
+    </main>
+    
+</body>
+</html>
